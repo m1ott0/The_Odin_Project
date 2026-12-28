@@ -16,7 +16,7 @@ Each project has its own directory containing its source code and documentation.
 | [Sign up Form](./sing-up-form/) | Interactive sign-up page with custom styling. | HTML, CSS |
 | [Admin Dashboard](./admin-dashboard/) | Animated, interactive admin dashboard. | HTML, CSS |
 | [Library](./library/) | Interactive, functional and animated library. | HTML, CSS, JavaScript |
-| [Tic Tac Toe](./tic-tac-toe/) | Immersive, interactive and addicting tic tac toe browser game. | HTML, CSS, JavaScript |
+| [Restaurant Page](./restaurant-page/) | Cultural, original designed and dynamic restaurant webpage. | HTML, CSS, JavaScript |
 
 ## 🌐 Live Demos
 
@@ -29,3 +29,4 @@ Each project has its own directory containing its source code and documentation.
 - [Admin Dashboard](https://m1ott0.github.io/the_odin_project/projects/admin-dashboard/)
 - [Library](https://m1ott0.github.io/the_odin_project/projects/library/)
 - [Tic Tac Toe](https://m1ott0.github.io/the_odin_project/projects/tic-tac-toe/)
+- [Restaurant Page](https://m1ott0.github.io/the_odin_project/projects/restaurant-page/)

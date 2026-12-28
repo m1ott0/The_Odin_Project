@@ -38,6 +38,7 @@
 | [**Admin Dashboard**](projects/admin-dashboard/) | A animated and interactive purple themed admin dashboard. | [View](https://m1ott0.github.io/the_odin_project/projects/admin-dashboard/) |
 | [**Library**](projects/library/) | A interactive and functional Glacial themed library to store your best books. | [View](https://m1ott0.github.io/the_odin_project/projects/library/) |
 | [**Tic Tac Toe**](projects/tic-tac-toe/) | A Immersive, interactive and addicting Scratch themed tic tac toe browser game. | [View](https://m1ott0.github.io/the_odin_project/projects/tic-tac-toe/) |
+| [**Restaurant Page**](projects/restaurant-page/) | An restaurant website inspired by the traditional brazilian açaí recipe. | [View](https://m1ott0.github.io/the_odin_project/projects/restaurant-page/) |
 
 ## Repository Structure
 
@@ -47,15 +48,16 @@ the_odin_project/
 ├── assignments/    # Course assignments
 ├── exercises/      # Practice exercises
 └── projects/       # Main projects
-    ├── landing_page/
     ├── odin_recipes/
+    ├── landing_page/
     ├── rock-paper-scissors/
     ├── etch-a-sketch/
     ├── calculator/
     ├── sing-up-form/
     ├── admin-dashboard/
     ├── library/
-    └── tic-tac-toe/
+    ├── tic-tac-toe/
+    └── restaurant-page/
 ```
 
 ---
