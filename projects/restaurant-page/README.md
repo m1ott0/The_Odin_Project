@@ -1,6 +1,6 @@
 # 🍽️ Restaurant Page
 
-An dynamic Restaurant website with a brand inspired by the traditional brazilian açaí recipe.
+A dynamic Restaurant website with a brand inspired by the traditional brazilian açaí recipe.
 
 ## 🌐 Preview
 
