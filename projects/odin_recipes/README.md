@@ -6,7 +6,7 @@ A simple recipe website featuring a collection of selected recipes. The project 
 
 ## Preview
 
-[Live Demo](https://m1ott0.github.io/the_odin_project/projects/odin_recipes/)
+[Live Demo](https://m1ott0.github.io/the-odin-project/projects/odin_recipes/)
 
 ## About
 

@@ -6,7 +6,7 @@ The project focuses on JavaScript fundamentals, functions, event listeners, DOM 
 
 ## Preview
 
-[Live Demo](https://m1ott0.github.io/the_odin_project/projects/rock-paper-scissors/)
+[Live Demo](https://m1ott0.github.io/the-odin-project/projects/rock-paper-scissors/)
 
 ## About
 

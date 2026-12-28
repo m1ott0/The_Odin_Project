@@ -6,7 +6,7 @@ This project was styled in the most part with `display: grid` to test my skills 
 
 ## Preview
 
-[**Live Demo**](https://m1ott0.github.io/the_odin_project/projects/admin-dashboard/)
+[**Live Demo**](https://m1ott0.github.io/the-odin-project/projects/admin-dashboard/)
 
 ![**Project Preview**](./assets/screenshots/final-version.png)
 

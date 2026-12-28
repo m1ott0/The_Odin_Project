@@ -6,7 +6,7 @@ The project focuses on DOM manipulation, event listeners, functions, and managin
 
 ## Preview
 
-[Live Demo](https://m1ott0.github.io/the_odin_project/projects/etch-a-sketch/)
+[Live Demo](https://m1ott0.github.io/the-odin-project/projects/etch-a-sketch/)
 
 ## About
 

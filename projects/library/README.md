@@ -5,7 +5,7 @@ An Glacial themed library that can save books, change it's color marker, add it 
 
 ## 🌐 Preview
 
-**Live Demo:** [View Project](https://m1ott0.github.io/the_odin_project/projects/library/)
+**Live Demo:** [View Project](https://m1ott0.github.io/the-odin-project/projects/library/)
 
 https://github.com/user-attachments/assets/dd6d0ee5-b553-448a-88e0-87e3b28258fd
 

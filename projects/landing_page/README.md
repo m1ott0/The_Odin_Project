@@ -6,7 +6,7 @@ An astronomy-themed website created to practice CSS layouts, Flexbox, and the st
 
 ## Preview
 
-[Live Demo](https://m1ott0.github.io/the_odin_project/projects/landing_page/)
+[Live Demo](https://m1ott0.github.io/the-odin-project/projects/landing_page/)
 
 ## About
 

@@ -6,7 +6,7 @@ The project concept it's a simple and functional calculator, with basic operatio
 
 ## Preview
 
-**[Live Demo](https://m1ott0.github.io/the_odin_project/projects/calculator/)**
+**[Live Demo](https://m1ott0.github.io/the-odin-project/projects/calculator/)**
 
 ![Project Preview](./screenshots/final-preview.png)
 

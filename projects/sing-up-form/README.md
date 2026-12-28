@@ -4,7 +4,7 @@ An interactive sing-up page with an imaginary brand created and styled especiall
 
 ## Preview
 
-[**Live Demo**](https://m1ott0.github.io/the_odin_project/projects/sing-up-form/)
+[**Live Demo**](https://m1ott0.github.io/the-odin-project/projects/sing-up-form/)
 
 ![Project Preview](./assets/screenshots/final-version.png)
 
